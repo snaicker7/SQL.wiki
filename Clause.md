@@ -1,4 +1,4 @@
-Sequence in which mysql works:-
+# Sequence in which mysql works:-
 
 1. From
 2. Where
